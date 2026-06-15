@@ -1,0 +1,14 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Open Graph preview image">
+  <!-- PLACEHOLDER OG IMAGE — replace with a real 1200x630 og.jpg and update layout.tsx -->
+  <defs>
+    <linearGradient id="og" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FAF6F0"/>
+      <stop offset="1" stop-color="#C4A88A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#og)"/>
+  <circle cx="980" cy="160" r="220" fill="#4A6FA5" fill-opacity="0.25"/>
+  <text x="90" y="300" font-family="Poppins, sans-serif" font-size="68" font-weight="700" fill="#1E3A5F" letter-spacing="-2">Dr. Elena Hart</text>
+  <text x="92" y="360" font-family="Poppins, sans-serif" font-size="28" fill="#7D5A45" letter-spacing="4">CLINICAL PSYCHOLOGIST</text>
+  <text x="92" y="430" font-family="Poppins, sans-serif" font-size="30" fill="#2A2A2A">Calm, evidence-based therapy — in person &amp; online.</text>
+</svg>

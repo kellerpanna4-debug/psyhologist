@@ -1,0 +1,22 @@
+<svg width="900" height="1100" viewBox="0 0 900 1100" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Calm abstract imagery">
+  <!-- PLACEHOLDER HERO IMAGERY — abstract calming shapes; swap for real art/photo -->
+  <defs>
+    <linearGradient id="h1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4A6FA5"/>
+      <stop offset="1" stop-color="#1E3A5F"/>
+    </linearGradient>
+    <radialGradient id="h2" cx="0.5" cy="0.4" r="0.7">
+      <stop offset="0" stop-color="#C4A88A"/>
+      <stop offset="1" stop-color="#7D5A45"/>
+    </radialGradient>
+    <linearGradient id="h3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FAF6F0"/>
+      <stop offset="1" stop-color="#C4A88A"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="1100" rx="32" fill="url(#h1)"/>
+  <circle cx="640" cy="320" r="220" fill="url(#h2)" fill-opacity="0.9"/>
+  <path d="M0 760 C 240 660 380 900 620 820 C 760 770 840 840 900 800 V1100 H0 Z" fill="url(#h3)" fill-opacity="0.85"/>
+  <circle cx="250" cy="280" r="90" fill="#FAF6F0" fill-opacity="0.18"/>
+  <circle cx="730" cy="640" r="60" fill="#FAF6F0" fill-opacity="0.22"/>
+</svg>
